@@ -1,0 +1,20 @@
+Job Title: Python Developer
+
+Experience: 0-1 Years
+
+Required Skills:
+- Python
+- SQL
+- FastAPI
+- REST APIs
+- Machine Learning
+- Git
+- Problem Solving
+
+Responsibilities:
+- Develop and maintain Python applications.
+- Build REST APIs using FastAPI.
+- Work with SQL databases.
+- Collaborate with development teams.
+- Write clean and maintainable code.
+- Debug and optimize applications.
