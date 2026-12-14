@@ -1,0 +1,8 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+tempCodeRunnerFile.py
+test_groq.py
+Week1/day5/llm_resume_evaluator/resume.pdf
