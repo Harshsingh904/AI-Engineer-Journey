@@ -1,0 +1,8 @@
+"Employees receive a 10% discount on all products.",
+    "Employees receive 15 days of paid annual leave.",
+    "The standard working hours are 9 AM to 6 PM.",
+    "Employees can work remotely two days per week.",
+    "All products come with a one-year warranty.",
+    "Customers can return products within 30 days.",
+    "Refunds are processed within seven business days.",
+    "New employees must complete a two-week onboarding program.",
